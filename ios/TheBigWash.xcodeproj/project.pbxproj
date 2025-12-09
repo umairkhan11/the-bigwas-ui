@@ -11,6 +11,76 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		89F2155587CD44E3BA44CAF6 /* Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 99EF1C2DBE314FBCAAD4F8D9 /* Poppins-Bold.ttf */; };
+		E21BFF4A45684DE4836C59DB /* Poppins-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2C353FD60F9B41FEA8D56CF4 /* Poppins-Medium.ttf */; };
+		489D6501F6504A268867FE88 /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EFDB251D54E14A9D86680C11 /* Poppins-Regular.ttf */; };
+		A30AB69072F543EF8B52203F /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 40DC5D0B2FAB49B2A0BC8DA3 /* Poppins-SemiBold.ttf */; };
+		E66561A0975248C38A1FE401 /* Poppins-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7DA336673EC24EFA9B8358F5 /* Poppins-Thin.ttf */; };
+		074883858F2F47E49D4A455E /* Manrope-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9351F565D7B04827BF8A5125 /* Manrope-Bold.ttf */; };
+		2F25897A44E740D8BF536361 /* Manrope-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8D14C45E2C1D478CB9C0C5B2 /* Manrope-ExtraBold.ttf */; };
+		9DB2E572BC344799895794C2 /* Manrope-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8B98972268F64C529EA2D001 /* Manrope-ExtraLight.ttf */; };
+		699AC56AC2974ED49BC4E243 /* Manrope-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0C470967BF494F21A3D72684 /* Manrope-Light.ttf */; };
+		3182C033942146848A817C19 /* Manrope-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A465E41F29E541229468A225 /* Manrope-Medium.ttf */; };
+		F0302117869E45D6913B256E /* Manrope-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4DB6D2DAA3594E52AAC7D2A5 /* Manrope-Regular.ttf */; };
+		A0E1CEF1E90043BAACAD37D1 /* Manrope-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9E881A250B5F4DB2B3DB5BC0 /* Manrope-SemiBold.ttf */; };
+		ACF4F26D96D743F48CDFFB3C /* Poppins-Black in Resources */ = {isa = PBXBuildFile; fileRef = E5D93D0B9A314D1CA18102D4 /* Poppins-Black */; };
+		C6A31EAF6708493F8DC01A1B /* Poppins-ExtraBold in Resources */ = {isa = PBXBuildFile; fileRef = E32A16AADB0F4C26AECE4899 /* Poppins-ExtraBold */; };
+		FFFEFD7A160043CD992389ED /* Poppins-ExtraLight in Resources */ = {isa = PBXBuildFile; fileRef = EAAA4F2358A24D3B853ACB56 /* Poppins-ExtraLight */; };
+		176BBF98D53949139D793D8D /* Poppins-Light in Resources */ = {isa = PBXBuildFile; fileRef = 20F41637B4414BCE90F9AEA2 /* Poppins-Light */; };
+		1BC5304EB0604DB89814575F /* Montserrat-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D3EAACF4C7A400DB27167E0 /* Montserrat-Black.ttf */; };
+		C52ABC1D99314EF79EDA2560 /* Montserrat-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6C63E7284FA441F496003C9B /* Montserrat-BlackItalic.ttf */; };
+		88F18B442F094EA4B3A83C1F /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D2F6C55917EE43CAA59CAED5 /* Montserrat-Bold.ttf */; };
+		C0010FAC2A794EE8868B8EA4 /* Montserrat-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0B03BB73A57A46698398E65D /* Montserrat-BoldItalic.ttf */; };
+		793090D70EBB4C0EB2EE398E /* Montserrat-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A6DC2D8328384CEE95EE84EC /* Montserrat-ExtraBold.ttf */; };
+		E179909A01074BD2BD71A9FE /* Montserrat-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 18D4960A77584CE0AABA5BF0 /* Montserrat-ExtraBoldItalic.ttf */; };
+		187B1654A1104581BB705FEC /* Montserrat-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 29BE8BA8B9C9404D9A1A2564 /* Montserrat-ExtraLight.ttf */; };
+		1152410CEE8A41EA8A6503CA /* Montserrat-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F729F2D0B5EC4B6DB7D2C18E /* Montserrat-ExtraLightItalic.ttf */; };
+		71BD54326D9E43DD8EC57472 /* Montserrat-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2B729B3B0B4C4706A2D8FC11 /* Montserrat-Italic.ttf */; };
+		63C2732A493B43109EFB72EB /* Montserrat-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 47F824E24DD4442E8063B43F /* Montserrat-Light.ttf */; };
+		AC96E008106B4486822A2928 /* Montserrat-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5275E5720351409E8E97B185 /* Montserrat-LightItalic.ttf */; };
+		25AF23151E51446FAD9416CA /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 54ED7B0A4E5E40A8B8A0F25F /* Montserrat-Medium.ttf */; };
+		0F9375537C7243EBBF9537DF /* Montserrat-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A3C3B524001343E2A2A54531 /* Montserrat-MediumItalic.ttf */; };
+		D8C62E7993A64ED4A47250DB /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 34ADE7CA88124E07BEA75A84 /* Montserrat-Regular.ttf */; };
+		C932F10EFDD944B38407D35D /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 38C8A8D367AE4B35B8A4F202 /* Montserrat-SemiBold.ttf */; };
+		5F2C6CE27783461794620A41 /* Montserrat-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8CC2EB4138624010A15C8EE5 /* Montserrat-SemiBoldItalic.ttf */; };
+		0F64D2ACC471465C984CC02F /* Montserrat-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D929EB1AA2F841018B2ADA56 /* Montserrat-Thin.ttf */; };
+		C85B6F09222141828F099852 /* Montserrat-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4DC38DB8C7084657A67450AD /* Montserrat-ThinItalic.ttf */; };
+		694DEC988511413EB87EB546 /* OpenSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A6533504E6434BF7977F36D7 /* OpenSans-Bold.ttf */; };
+		0E4EB1A61CCF4C5BB97B1487 /* OpenSans-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BCEF9706F3DD4576AB8FA9A5 /* OpenSans-BoldItalic.ttf */; };
+		30E585B0AD4045889093A784 /* OpenSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8474FB403B49A989757CD0 /* OpenSans-ExtraBold.ttf */; };
+		3EFF333E86804EA689F40FF9 /* OpenSans-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5294FB5B2BFC4DC4B77463C7 /* OpenSans-ExtraBoldItalic.ttf */; };
+		E007003F24CA46FCB04825D2 /* OpenSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 33CB6FA5E20A4E9C8798E156 /* OpenSans-Italic.ttf */; };
+		BDE41B31524A47FE81B07D5C /* OpenSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8A97C7A9CCF149DF89A9BF56 /* OpenSans-Light.ttf */; };
+		3F6F70BE49C84FD782DF4633 /* OpenSans-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3DAD481EBA0D43ED93F51F88 /* OpenSans-LightItalic.ttf */; };
+		3B13B12C7EE24A8C8C9F5933 /* OpenSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D5A8F434BDE04EE4B65CEFE7 /* OpenSans-Medium.ttf */; };
+		4271137781EC4715A847A4E4 /* OpenSans-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D83312E7AEBB48F7BB8B6493 /* OpenSans-MediumItalic.ttf */; };
+		44C89138EA334F76A778A4FE /* OpenSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 75805AC3B42C4BE4999FFFA7 /* OpenSans-Regular.ttf */; };
+		66F4CBF523944F029E80AB2C /* OpenSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 238C0B305C524A7286FFF4B2 /* OpenSans-SemiBold.ttf */; };
+		BB5D09713E5947678DF71E6B /* OpenSans-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1232D8B03DC44E0786C7FA6D /* OpenSans-SemiBoldItalic.ttf */; };
+		C854B97588984AC780301CD6 /* OpenSans_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B62732D2EC0F449DAB4FD44D /* OpenSans_Condensed-Bold.ttf */; };
+		CBE0140FEE414D6AAE4CBFA1 /* OpenSans_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C38D53BCC7E3409798F58E53 /* OpenSans_Condensed-BoldItalic.ttf */; };
+		B1BEFB1979F04B92B7B2B3D8 /* OpenSans_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 70E0BB4520E44F23AA5B039B /* OpenSans_Condensed-ExtraBold.ttf */; };
+		9D73C722C9524776AB316B0B /* OpenSans_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A5822CEF74C7465FB14B53BC /* OpenSans_Condensed-ExtraBoldItalic.ttf */; };
+		14B71F4FCA4143069D0A0F89 /* OpenSans_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 60AE48AA925F4E88A6EDBFBD /* OpenSans_Condensed-Italic.ttf */; };
+		36E569E6AD6047E4A7440613 /* OpenSans_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9FD22B54CC214BBEA5F50896 /* OpenSans_Condensed-Light.ttf */; };
+		C7FD8C6E80914B1189BE5CFD /* OpenSans_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A0ADB4BCB3E2464190EAE23C /* OpenSans_Condensed-LightItalic.ttf */; };
+		F124719581534A8291F26361 /* OpenSans_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CA139047D0C744A68E2B12DB /* OpenSans_Condensed-Medium.ttf */; };
+		620E57827BD840E9858CC12B /* OpenSans_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 86111D9D7C4146A7AD35787E /* OpenSans_Condensed-MediumItalic.ttf */; };
+		523C143EC9624EE99623B960 /* OpenSans_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F4C74DABDBE54016BA5079CD /* OpenSans_Condensed-Regular.ttf */; };
+		73E81CC71C8046568BB376BE /* OpenSans_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 60323CC9FCBA4106BA3E9E2B /* OpenSans_Condensed-SemiBold.ttf */; };
+		7659204CF3884CCE8872250B /* OpenSans_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 27167E07CA024ACAA918A94B /* OpenSans_Condensed-SemiBoldItalic.ttf */; };
+		738DABCB93C04475B0583BC9 /* OpenSans_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BBC15EC7971A4AE5BE65AF56 /* OpenSans_SemiCondensed-Bold.ttf */; };
+		C598D98B306647D6B203EE30 /* OpenSans_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7EFC95A70B3F43728ABD3DE9 /* OpenSans_SemiCondensed-BoldItalic.ttf */; };
+		B01DA859FAAA4DA8B84AC02E /* OpenSans_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 744F3338484B4E7580D43F1B /* OpenSans_SemiCondensed-ExtraBold.ttf */; };
+		115D420D25D340BDB159AF5F /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F65745BE81D54EA4A7D6ED24 /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf */; };
+		1A541B15EEF147828F565260 /* OpenSans_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D969A0B002BD47FBBF85F7D7 /* OpenSans_SemiCondensed-Italic.ttf */; };
+		1CD800B6E4FC4E18A43A6C2E /* OpenSans_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 88558A4375504E66A8026597 /* OpenSans_SemiCondensed-Light.ttf */; };
+		829196BF734A4F4E92853D68 /* OpenSans_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E3556A7322CE40D9BE2C5BE4 /* OpenSans_SemiCondensed-LightItalic.ttf */; };
+		3CC286C63D674732AA24ED59 /* OpenSans_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 449DD5CEE410420DB9488C68 /* OpenSans_SemiCondensed-Medium.ttf */; };
+		79314257DE0A45C8A983E019 /* OpenSans_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 738C7DD65A5C408DAD906EDD /* OpenSans_SemiCondensed-MediumItalic.ttf */; };
+		860EEA87E04F43A8A7E4BCB8 /* OpenSans_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2BA4CBA8225D4FBEAA29DDDF /* OpenSans_SemiCondensed-Regular.ttf */; };
+		96B1BCB8F50B423AAC9DE76B /* OpenSans_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 53A708F631524A3BB7F3FF30 /* OpenSans_SemiCondensed-SemiBold.ttf */; };
+		95D7024736244BB983CB5A63 /* OpenSans_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 46316604058E478FA0666177 /* OpenSans_SemiCondensed-SemiBoldItalic.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +94,76 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = TheBigWash/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = TheBigWash/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		99EF1C2DBE314FBCAAD4F8D9 /* Poppins-Bold.ttf */ = {isa = PBXFileReference; name = "Poppins-Bold.ttf"; path = "../Src/assets/fonts/Poppins-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2C353FD60F9B41FEA8D56CF4 /* Poppins-Medium.ttf */ = {isa = PBXFileReference; name = "Poppins-Medium.ttf"; path = "../Src/assets/fonts/Poppins-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EFDB251D54E14A9D86680C11 /* Poppins-Regular.ttf */ = {isa = PBXFileReference; name = "Poppins-Regular.ttf"; path = "../Src/assets/fonts/Poppins-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		40DC5D0B2FAB49B2A0BC8DA3 /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; name = "Poppins-SemiBold.ttf"; path = "../Src/assets/fonts/Poppins-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7DA336673EC24EFA9B8358F5 /* Poppins-Thin.ttf */ = {isa = PBXFileReference; name = "Poppins-Thin.ttf"; path = "../Src/assets/fonts/Poppins-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9351F565D7B04827BF8A5125 /* Manrope-Bold.ttf */ = {isa = PBXFileReference; name = "Manrope-Bold.ttf"; path = "../Src/assets/fonts/Manrope-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8D14C45E2C1D478CB9C0C5B2 /* Manrope-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Manrope-ExtraBold.ttf"; path = "../Src/assets/fonts/Manrope-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8B98972268F64C529EA2D001 /* Manrope-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Manrope-ExtraLight.ttf"; path = "../Src/assets/fonts/Manrope-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0C470967BF494F21A3D72684 /* Manrope-Light.ttf */ = {isa = PBXFileReference; name = "Manrope-Light.ttf"; path = "../Src/assets/fonts/Manrope-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A465E41F29E541229468A225 /* Manrope-Medium.ttf */ = {isa = PBXFileReference; name = "Manrope-Medium.ttf"; path = "../Src/assets/fonts/Manrope-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4DB6D2DAA3594E52AAC7D2A5 /* Manrope-Regular.ttf */ = {isa = PBXFileReference; name = "Manrope-Regular.ttf"; path = "../Src/assets/fonts/Manrope-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9E881A250B5F4DB2B3DB5BC0 /* Manrope-SemiBold.ttf */ = {isa = PBXFileReference; name = "Manrope-SemiBold.ttf"; path = "../Src/assets/fonts/Manrope-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E5D93D0B9A314D1CA18102D4 /* Poppins-Black */ = {isa = PBXFileReference; name = "Poppins-Black"; path = "../Src/assets/fonts/Poppins-Black"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E32A16AADB0F4C26AECE4899 /* Poppins-ExtraBold */ = {isa = PBXFileReference; name = "Poppins-ExtraBold"; path = "../Src/assets/fonts/Poppins-ExtraBold"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EAAA4F2358A24D3B853ACB56 /* Poppins-ExtraLight */ = {isa = PBXFileReference; name = "Poppins-ExtraLight"; path = "../Src/assets/fonts/Poppins-ExtraLight"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		20F41637B4414BCE90F9AEA2 /* Poppins-Light */ = {isa = PBXFileReference; name = "Poppins-Light"; path = "../Src/assets/fonts/Poppins-Light"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2D3EAACF4C7A400DB27167E0 /* Montserrat-Black.ttf */ = {isa = PBXFileReference; name = "Montserrat-Black.ttf"; path = "../Src/assets/fonts/Montserrat-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6C63E7284FA441F496003C9B /* Montserrat-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-BlackItalic.ttf"; path = "../Src/assets/fonts/Montserrat-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D2F6C55917EE43CAA59CAED5 /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; name = "Montserrat-Bold.ttf"; path = "../Src/assets/fonts/Montserrat-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0B03BB73A57A46698398E65D /* Montserrat-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-BoldItalic.ttf"; path = "../Src/assets/fonts/Montserrat-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A6DC2D8328384CEE95EE84EC /* Montserrat-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraBold.ttf"; path = "../Src/assets/fonts/Montserrat-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		18D4960A77584CE0AABA5BF0 /* Montserrat-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraBoldItalic.ttf"; path = "../Src/assets/fonts/Montserrat-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		29BE8BA8B9C9404D9A1A2564 /* Montserrat-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraLight.ttf"; path = "../Src/assets/fonts/Montserrat-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F729F2D0B5EC4B6DB7D2C18E /* Montserrat-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraLightItalic.ttf"; path = "../Src/assets/fonts/Montserrat-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2B729B3B0B4C4706A2D8FC11 /* Montserrat-Italic.ttf */ = {isa = PBXFileReference; name = "Montserrat-Italic.ttf"; path = "../Src/assets/fonts/Montserrat-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		47F824E24DD4442E8063B43F /* Montserrat-Light.ttf */ = {isa = PBXFileReference; name = "Montserrat-Light.ttf"; path = "../Src/assets/fonts/Montserrat-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5275E5720351409E8E97B185 /* Montserrat-LightItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-LightItalic.ttf"; path = "../Src/assets/fonts/Montserrat-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		54ED7B0A4E5E40A8B8A0F25F /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; name = "Montserrat-Medium.ttf"; path = "../Src/assets/fonts/Montserrat-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A3C3B524001343E2A2A54531 /* Montserrat-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-MediumItalic.ttf"; path = "../Src/assets/fonts/Montserrat-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		34ADE7CA88124E07BEA75A84 /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; name = "Montserrat-Regular.ttf"; path = "../Src/assets/fonts/Montserrat-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		38C8A8D367AE4B35B8A4F202 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; name = "Montserrat-SemiBold.ttf"; path = "../Src/assets/fonts/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8CC2EB4138624010A15C8EE5 /* Montserrat-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-SemiBoldItalic.ttf"; path = "../Src/assets/fonts/Montserrat-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D929EB1AA2F841018B2ADA56 /* Montserrat-Thin.ttf */ = {isa = PBXFileReference; name = "Montserrat-Thin.ttf"; path = "../Src/assets/fonts/Montserrat-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4DC38DB8C7084657A67450AD /* Montserrat-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ThinItalic.ttf"; path = "../Src/assets/fonts/Montserrat-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A6533504E6434BF7977F36D7 /* OpenSans-Bold.ttf */ = {isa = PBXFileReference; name = "OpenSans-Bold.ttf"; path = "../Src/assets/fonts/OpenSans-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BCEF9706F3DD4576AB8FA9A5 /* OpenSans-BoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-BoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2D8474FB403B49A989757CD0 /* OpenSans-ExtraBold.ttf */ = {isa = PBXFileReference; name = "OpenSans-ExtraBold.ttf"; path = "../Src/assets/fonts/OpenSans-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5294FB5B2BFC4DC4B77463C7 /* OpenSans-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-ExtraBoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		33CB6FA5E20A4E9C8798E156 /* OpenSans-Italic.ttf */ = {isa = PBXFileReference; name = "OpenSans-Italic.ttf"; path = "../Src/assets/fonts/OpenSans-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8A97C7A9CCF149DF89A9BF56 /* OpenSans-Light.ttf */ = {isa = PBXFileReference; name = "OpenSans-Light.ttf"; path = "../Src/assets/fonts/OpenSans-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3DAD481EBA0D43ED93F51F88 /* OpenSans-LightItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-LightItalic.ttf"; path = "../Src/assets/fonts/OpenSans-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D5A8F434BDE04EE4B65CEFE7 /* OpenSans-Medium.ttf */ = {isa = PBXFileReference; name = "OpenSans-Medium.ttf"; path = "../Src/assets/fonts/OpenSans-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D83312E7AEBB48F7BB8B6493 /* OpenSans-MediumItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-MediumItalic.ttf"; path = "../Src/assets/fonts/OpenSans-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		75805AC3B42C4BE4999FFFA7 /* OpenSans-Regular.ttf */ = {isa = PBXFileReference; name = "OpenSans-Regular.ttf"; path = "../Src/assets/fonts/OpenSans-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		238C0B305C524A7286FFF4B2 /* OpenSans-SemiBold.ttf */ = {isa = PBXFileReference; name = "OpenSans-SemiBold.ttf"; path = "../Src/assets/fonts/OpenSans-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1232D8B03DC44E0786C7FA6D /* OpenSans-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-SemiBoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B62732D2EC0F449DAB4FD44D /* OpenSans_Condensed-Bold.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Bold.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C38D53BCC7E3409798F58E53 /* OpenSans_Condensed-BoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-BoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		70E0BB4520E44F23AA5B039B /* OpenSans_Condensed-ExtraBold.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-ExtraBold.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A5822CEF74C7465FB14B53BC /* OpenSans_Condensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-ExtraBoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		60AE48AA925F4E88A6EDBFBD /* OpenSans_Condensed-Italic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Italic.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9FD22B54CC214BBEA5F50896 /* OpenSans_Condensed-Light.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Light.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A0ADB4BCB3E2464190EAE23C /* OpenSans_Condensed-LightItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-LightItalic.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CA139047D0C744A68E2B12DB /* OpenSans_Condensed-Medium.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Medium.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		86111D9D7C4146A7AD35787E /* OpenSans_Condensed-MediumItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-MediumItalic.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F4C74DABDBE54016BA5079CD /* OpenSans_Condensed-Regular.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Regular.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		60323CC9FCBA4106BA3E9E2B /* OpenSans_Condensed-SemiBold.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-SemiBold.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		27167E07CA024ACAA918A94B /* OpenSans_Condensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-SemiBoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans_Condensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BBC15EC7971A4AE5BE65AF56 /* OpenSans_SemiCondensed-Bold.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Bold.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7EFC95A70B3F43728ABD3DE9 /* OpenSans_SemiCondensed-BoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-BoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		744F3338484B4E7580D43F1B /* OpenSans_SemiCondensed-ExtraBold.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-ExtraBold.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F65745BE81D54EA4A7D6ED24 /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-ExtraBoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D969A0B002BD47FBBF85F7D7 /* OpenSans_SemiCondensed-Italic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Italic.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		88558A4375504E66A8026597 /* OpenSans_SemiCondensed-Light.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Light.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E3556A7322CE40D9BE2C5BE4 /* OpenSans_SemiCondensed-LightItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-LightItalic.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		449DD5CEE410420DB9488C68 /* OpenSans_SemiCondensed-Medium.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Medium.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		738C7DD65A5C408DAD906EDD /* OpenSans_SemiCondensed-MediumItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-MediumItalic.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2BA4CBA8225D4FBEAA29DDDF /* OpenSans_SemiCondensed-Regular.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Regular.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		53A708F631524A3BB7F3FF30 /* OpenSans_SemiCondensed-SemiBold.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-SemiBold.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		46316604058E478FA0666177 /* OpenSans_SemiCondensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-SemiBoldItalic.ttf"; path = "../Src/assets/fonts/OpenSans_SemiCondensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +214,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				768714C108DB4F6BB069FB46 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +237,84 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		768714C108DB4F6BB069FB46 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				99EF1C2DBE314FBCAAD4F8D9 /* Poppins-Bold.ttf */,
+				2C353FD60F9B41FEA8D56CF4 /* Poppins-Medium.ttf */,
+				EFDB251D54E14A9D86680C11 /* Poppins-Regular.ttf */,
+				40DC5D0B2FAB49B2A0BC8DA3 /* Poppins-SemiBold.ttf */,
+				7DA336673EC24EFA9B8358F5 /* Poppins-Thin.ttf */,
+				9351F565D7B04827BF8A5125 /* Manrope-Bold.ttf */,
+				8D14C45E2C1D478CB9C0C5B2 /* Manrope-ExtraBold.ttf */,
+				8B98972268F64C529EA2D001 /* Manrope-ExtraLight.ttf */,
+				0C470967BF494F21A3D72684 /* Manrope-Light.ttf */,
+				A465E41F29E541229468A225 /* Manrope-Medium.ttf */,
+				4DB6D2DAA3594E52AAC7D2A5 /* Manrope-Regular.ttf */,
+				9E881A250B5F4DB2B3DB5BC0 /* Manrope-SemiBold.ttf */,
+				E5D93D0B9A314D1CA18102D4 /* Poppins-Black */,
+				E32A16AADB0F4C26AECE4899 /* Poppins-ExtraBold */,
+				EAAA4F2358A24D3B853ACB56 /* Poppins-ExtraLight */,
+				20F41637B4414BCE90F9AEA2 /* Poppins-Light */,
+				2D3EAACF4C7A400DB27167E0 /* Montserrat-Black.ttf */,
+				6C63E7284FA441F496003C9B /* Montserrat-BlackItalic.ttf */,
+				D2F6C55917EE43CAA59CAED5 /* Montserrat-Bold.ttf */,
+				0B03BB73A57A46698398E65D /* Montserrat-BoldItalic.ttf */,
+				A6DC2D8328384CEE95EE84EC /* Montserrat-ExtraBold.ttf */,
+				18D4960A77584CE0AABA5BF0 /* Montserrat-ExtraBoldItalic.ttf */,
+				29BE8BA8B9C9404D9A1A2564 /* Montserrat-ExtraLight.ttf */,
+				F729F2D0B5EC4B6DB7D2C18E /* Montserrat-ExtraLightItalic.ttf */,
+				2B729B3B0B4C4706A2D8FC11 /* Montserrat-Italic.ttf */,
+				47F824E24DD4442E8063B43F /* Montserrat-Light.ttf */,
+				5275E5720351409E8E97B185 /* Montserrat-LightItalic.ttf */,
+				54ED7B0A4E5E40A8B8A0F25F /* Montserrat-Medium.ttf */,
+				A3C3B524001343E2A2A54531 /* Montserrat-MediumItalic.ttf */,
+				34ADE7CA88124E07BEA75A84 /* Montserrat-Regular.ttf */,
+				38C8A8D367AE4B35B8A4F202 /* Montserrat-SemiBold.ttf */,
+				8CC2EB4138624010A15C8EE5 /* Montserrat-SemiBoldItalic.ttf */,
+				D929EB1AA2F841018B2ADA56 /* Montserrat-Thin.ttf */,
+				4DC38DB8C7084657A67450AD /* Montserrat-ThinItalic.ttf */,
+				A6533504E6434BF7977F36D7 /* OpenSans-Bold.ttf */,
+				BCEF9706F3DD4576AB8FA9A5 /* OpenSans-BoldItalic.ttf */,
+				2D8474FB403B49A989757CD0 /* OpenSans-ExtraBold.ttf */,
+				5294FB5B2BFC4DC4B77463C7 /* OpenSans-ExtraBoldItalic.ttf */,
+				33CB6FA5E20A4E9C8798E156 /* OpenSans-Italic.ttf */,
+				8A97C7A9CCF149DF89A9BF56 /* OpenSans-Light.ttf */,
+				3DAD481EBA0D43ED93F51F88 /* OpenSans-LightItalic.ttf */,
+				D5A8F434BDE04EE4B65CEFE7 /* OpenSans-Medium.ttf */,
+				D83312E7AEBB48F7BB8B6493 /* OpenSans-MediumItalic.ttf */,
+				75805AC3B42C4BE4999FFFA7 /* OpenSans-Regular.ttf */,
+				238C0B305C524A7286FFF4B2 /* OpenSans-SemiBold.ttf */,
+				1232D8B03DC44E0786C7FA6D /* OpenSans-SemiBoldItalic.ttf */,
+				B62732D2EC0F449DAB4FD44D /* OpenSans_Condensed-Bold.ttf */,
+				C38D53BCC7E3409798F58E53 /* OpenSans_Condensed-BoldItalic.ttf */,
+				70E0BB4520E44F23AA5B039B /* OpenSans_Condensed-ExtraBold.ttf */,
+				A5822CEF74C7465FB14B53BC /* OpenSans_Condensed-ExtraBoldItalic.ttf */,
+				60AE48AA925F4E88A6EDBFBD /* OpenSans_Condensed-Italic.ttf */,
+				9FD22B54CC214BBEA5F50896 /* OpenSans_Condensed-Light.ttf */,
+				A0ADB4BCB3E2464190EAE23C /* OpenSans_Condensed-LightItalic.ttf */,
+				CA139047D0C744A68E2B12DB /* OpenSans_Condensed-Medium.ttf */,
+				86111D9D7C4146A7AD35787E /* OpenSans_Condensed-MediumItalic.ttf */,
+				F4C74DABDBE54016BA5079CD /* OpenSans_Condensed-Regular.ttf */,
+				60323CC9FCBA4106BA3E9E2B /* OpenSans_Condensed-SemiBold.ttf */,
+				27167E07CA024ACAA918A94B /* OpenSans_Condensed-SemiBoldItalic.ttf */,
+				BBC15EC7971A4AE5BE65AF56 /* OpenSans_SemiCondensed-Bold.ttf */,
+				7EFC95A70B3F43728ABD3DE9 /* OpenSans_SemiCondensed-BoldItalic.ttf */,
+				744F3338484B4E7580D43F1B /* OpenSans_SemiCondensed-ExtraBold.ttf */,
+				F65745BE81D54EA4A7D6ED24 /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf */,
+				D969A0B002BD47FBBF85F7D7 /* OpenSans_SemiCondensed-Italic.ttf */,
+				88558A4375504E66A8026597 /* OpenSans_SemiCondensed-Light.ttf */,
+				E3556A7322CE40D9BE2C5BE4 /* OpenSans_SemiCondensed-LightItalic.ttf */,
+				449DD5CEE410420DB9488C68 /* OpenSans_SemiCondensed-Medium.ttf */,
+				738C7DD65A5C408DAD906EDD /* OpenSans_SemiCondensed-MediumItalic.ttf */,
+				2BA4CBA8225D4FBEAA29DDDF /* OpenSans_SemiCondensed-Regular.ttf */,
+				53A708F631524A3BB7F3FF30 /* OpenSans_SemiCondensed-SemiBold.ttf */,
+				46316604058E478FA0666177 /* OpenSans_SemiCondensed-SemiBoldItalic.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +378,76 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				89F2155587CD44E3BA44CAF6 /* Poppins-Bold.ttf in Resources */,
+				E21BFF4A45684DE4836C59DB /* Poppins-Medium.ttf in Resources */,
+				489D6501F6504A268867FE88 /* Poppins-Regular.ttf in Resources */,
+				A30AB69072F543EF8B52203F /* Poppins-SemiBold.ttf in Resources */,
+				E66561A0975248C38A1FE401 /* Poppins-Thin.ttf in Resources */,
+				074883858F2F47E49D4A455E /* Manrope-Bold.ttf in Resources */,
+				2F25897A44E740D8BF536361 /* Manrope-ExtraBold.ttf in Resources */,
+				9DB2E572BC344799895794C2 /* Manrope-ExtraLight.ttf in Resources */,
+				699AC56AC2974ED49BC4E243 /* Manrope-Light.ttf in Resources */,
+				3182C033942146848A817C19 /* Manrope-Medium.ttf in Resources */,
+				F0302117869E45D6913B256E /* Manrope-Regular.ttf in Resources */,
+				A0E1CEF1E90043BAACAD37D1 /* Manrope-SemiBold.ttf in Resources */,
+				ACF4F26D96D743F48CDFFB3C /* Poppins-Black in Resources */,
+				C6A31EAF6708493F8DC01A1B /* Poppins-ExtraBold in Resources */,
+				FFFEFD7A160043CD992389ED /* Poppins-ExtraLight in Resources */,
+				176BBF98D53949139D793D8D /* Poppins-Light in Resources */,
+				1BC5304EB0604DB89814575F /* Montserrat-Black.ttf in Resources */,
+				C52ABC1D99314EF79EDA2560 /* Montserrat-BlackItalic.ttf in Resources */,
+				88F18B442F094EA4B3A83C1F /* Montserrat-Bold.ttf in Resources */,
+				C0010FAC2A794EE8868B8EA4 /* Montserrat-BoldItalic.ttf in Resources */,
+				793090D70EBB4C0EB2EE398E /* Montserrat-ExtraBold.ttf in Resources */,
+				E179909A01074BD2BD71A9FE /* Montserrat-ExtraBoldItalic.ttf in Resources */,
+				187B1654A1104581BB705FEC /* Montserrat-ExtraLight.ttf in Resources */,
+				1152410CEE8A41EA8A6503CA /* Montserrat-ExtraLightItalic.ttf in Resources */,
+				71BD54326D9E43DD8EC57472 /* Montserrat-Italic.ttf in Resources */,
+				63C2732A493B43109EFB72EB /* Montserrat-Light.ttf in Resources */,
+				AC96E008106B4486822A2928 /* Montserrat-LightItalic.ttf in Resources */,
+				25AF23151E51446FAD9416CA /* Montserrat-Medium.ttf in Resources */,
+				0F9375537C7243EBBF9537DF /* Montserrat-MediumItalic.ttf in Resources */,
+				D8C62E7993A64ED4A47250DB /* Montserrat-Regular.ttf in Resources */,
+				C932F10EFDD944B38407D35D /* Montserrat-SemiBold.ttf in Resources */,
+				5F2C6CE27783461794620A41 /* Montserrat-SemiBoldItalic.ttf in Resources */,
+				0F64D2ACC471465C984CC02F /* Montserrat-Thin.ttf in Resources */,
+				C85B6F09222141828F099852 /* Montserrat-ThinItalic.ttf in Resources */,
+				694DEC988511413EB87EB546 /* OpenSans-Bold.ttf in Resources */,
+				0E4EB1A61CCF4C5BB97B1487 /* OpenSans-BoldItalic.ttf in Resources */,
+				30E585B0AD4045889093A784 /* OpenSans-ExtraBold.ttf in Resources */,
+				3EFF333E86804EA689F40FF9 /* OpenSans-ExtraBoldItalic.ttf in Resources */,
+				E007003F24CA46FCB04825D2 /* OpenSans-Italic.ttf in Resources */,
+				BDE41B31524A47FE81B07D5C /* OpenSans-Light.ttf in Resources */,
+				3F6F70BE49C84FD782DF4633 /* OpenSans-LightItalic.ttf in Resources */,
+				3B13B12C7EE24A8C8C9F5933 /* OpenSans-Medium.ttf in Resources */,
+				4271137781EC4715A847A4E4 /* OpenSans-MediumItalic.ttf in Resources */,
+				44C89138EA334F76A778A4FE /* OpenSans-Regular.ttf in Resources */,
+				66F4CBF523944F029E80AB2C /* OpenSans-SemiBold.ttf in Resources */,
+				BB5D09713E5947678DF71E6B /* OpenSans-SemiBoldItalic.ttf in Resources */,
+				C854B97588984AC780301CD6 /* OpenSans_Condensed-Bold.ttf in Resources */,
+				CBE0140FEE414D6AAE4CBFA1 /* OpenSans_Condensed-BoldItalic.ttf in Resources */,
+				B1BEFB1979F04B92B7B2B3D8 /* OpenSans_Condensed-ExtraBold.ttf in Resources */,
+				9D73C722C9524776AB316B0B /* OpenSans_Condensed-ExtraBoldItalic.ttf in Resources */,
+				14B71F4FCA4143069D0A0F89 /* OpenSans_Condensed-Italic.ttf in Resources */,
+				36E569E6AD6047E4A7440613 /* OpenSans_Condensed-Light.ttf in Resources */,
+				C7FD8C6E80914B1189BE5CFD /* OpenSans_Condensed-LightItalic.ttf in Resources */,
+				F124719581534A8291F26361 /* OpenSans_Condensed-Medium.ttf in Resources */,
+				620E57827BD840E9858CC12B /* OpenSans_Condensed-MediumItalic.ttf in Resources */,
+				523C143EC9624EE99623B960 /* OpenSans_Condensed-Regular.ttf in Resources */,
+				73E81CC71C8046568BB376BE /* OpenSans_Condensed-SemiBold.ttf in Resources */,
+				7659204CF3884CCE8872250B /* OpenSans_Condensed-SemiBoldItalic.ttf in Resources */,
+				738DABCB93C04475B0583BC9 /* OpenSans_SemiCondensed-Bold.ttf in Resources */,
+				C598D98B306647D6B203EE30 /* OpenSans_SemiCondensed-BoldItalic.ttf in Resources */,
+				B01DA859FAAA4DA8B84AC02E /* OpenSans_SemiCondensed-ExtraBold.ttf in Resources */,
+				115D420D25D340BDB159AF5F /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				1A541B15EEF147828F565260 /* OpenSans_SemiCondensed-Italic.ttf in Resources */,
+				1CD800B6E4FC4E18A43A6C2E /* OpenSans_SemiCondensed-Light.ttf in Resources */,
+				829196BF734A4F4E92853D68 /* OpenSans_SemiCondensed-LightItalic.ttf in Resources */,
+				3CC286C63D674732AA24ED59 /* OpenSans_SemiCondensed-Medium.ttf in Resources */,
+				79314257DE0A45C8A983E019 /* OpenSans_SemiCondensed-MediumItalic.ttf in Resources */,
+				860EEA87E04F43A8A7E4BCB8 /* OpenSans_SemiCondensed-Regular.ttf in Resources */,
+				96B1BCB8F50B423AAC9DE76B /* OpenSans_SemiCondensed-SemiBold.ttf in Resources */,
+				95D7024736244BB983CB5A63 /* OpenSans_SemiCondensed-SemiBoldItalic.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
